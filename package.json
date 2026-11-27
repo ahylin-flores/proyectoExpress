@@ -1,0 +1,13 @@
+{
+  "name": "hola-express",
+  "version": "1.0.0",
+  "description": "Hola Mundo con Express.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
