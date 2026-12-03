@@ -6,7 +6,7 @@ const port = 3000
 // Ruta principal: responde cuando se visita http://localhost:3000/
 app.get('/', (req, res) => {
   // CAMBIA "TU NOMBRE" por tu nombre real
-  res.send('¡Hola 24040312!')
+  res.send('¡Hola Ahylin!')
 })
 
 // Iniciamos el servidor
